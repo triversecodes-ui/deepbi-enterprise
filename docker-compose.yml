@@ -1,0 +1,17 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports: ["8000:8000"]
+    volumes:
+      - ./datasets:/app/datasets
+      - ./generated_reports:/app/generated_reports
+      - ./model_artifacts:/app/model_artifacts
+      - ./deepbi.sqlite3:/app/deepbi.sqlite3
+    environment:
+      CORS_ORIGINS: http://localhost:5173
+  frontend:
+    build: ./frontend
+    ports: ["5173:80"]
+    depends_on: [api]
