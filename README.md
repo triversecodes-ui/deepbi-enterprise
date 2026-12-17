@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# deepbi-enterprise
-=======
 # DeepBI Enterprise — Functional Starter Implementation
 
 This is an **initial working implementation**, not the complete 22-section enterprise specification. The implemented features use actual uploaded data, not hardcoded business results.
@@ -53,4 +50,3 @@ PYTHONPATH=. pytest -q
 
 ## Data rules
 KPI names must match recognized financial columns (revenue/sales/amount, expenses/expense/cost, profit). Gross/net profit semantics are not inferred. Outliers are flagged, not silently removed. Auto task detection is heuristic. Model artifacts are local and must only be loaded from trusted storage.
->>>>>>> a1da752 (Updated backend and frontend)
