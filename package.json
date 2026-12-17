@@ -1,7 +1,0 @@
-{
-  "name": "deepbi-enterprise-root",
-  "private": true,
-  "scripts": {
-    "build": "npm --prefix frontend install && npm --prefix frontend run build && rm -rf public && cp -r frontend/dist public"
-  }
-}
