@@ -1,7 +1,7 @@
 import './app-clean';
 /*
 import React,{useEffect,useState} from 'react';import{createRoot}from'react-dom/client';import axios from 'axios';import {Area,AreaChart,Bar,BarChart,CartesianGrid,ComposedChart,Funnel,FunnelChart,Legend,Line,LineChart,Pie,PieChart,PolarAngleAxis,PolarGrid,PolarRadiusAxis,Radar,RadarChart,RadialBar,RadialBarChart,Scatter,ScatterChart,Tooltip,XAxis,YAxis,ZAxis,ResponsiveContainer} from 'recharts';import './style.css';
-const API=import.meta.env.VITE_API_URL||'http://localhost:8000';const http=axios.create({baseURL:API});
+const API=import.meta.env.VITE_API_URL??'';const http=axios.create({baseURL:API});
 type Dataset={id:string;name:string;rows:number;columns:number};
 function App(){const[datasets,setDatasets]=useState<Dataset[]>([]),[selected,setSelected]=useState(''),[preview,setPreview]=useState<any>(null),[profile,setProfile]=useState<any>(null),[bi,setBi]=useState<any>(null),[training,setTraining]=useState<any>(null),[target,setTarget]=useState(''),[busy,setBusy]=useState(false),[message,setMessage]=useState(''),[tab,setTab]=useState('Dashboard'),[chartX,setChartX]=useState(''),[chartY,setChartY]=useState(''),[chartCategory,setChartCategory]=useState('');
 const columns=preview?.columns||[];
